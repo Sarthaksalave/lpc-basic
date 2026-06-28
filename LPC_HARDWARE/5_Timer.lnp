@@ -1,0 +1,6 @@
+--cpu ARM7TDMI
+".\5_timer.o"
+--strict --scatter ".\5_Timer.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\5_Timer.map" -o .\5_Timer.axf

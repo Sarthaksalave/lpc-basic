@@ -1,0 +1,49 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+C:\Users\hp\OneDrive\Desktop\lpc\program\10_RTC.uvproj
+Project File Date:  03/02/2026
+
+<h2>Output:</h2>
+Build target 'Target 1'
+compiling 10_RTC.c...
+10_RTC.c(112): warning:  #1-D: last line of file ends without a newline
+   }
+linking...
+Program Size: Code=1568 RO-data=16 RW-data=0 ZI-data=1256  
+FromELF: creating hex file...
+".\10_RTC.axf" - 0 Error(s), 1 Warning(s).
+</pre>
+</body>
+</html>
+.
+Target not created
+d
+or pointer type
+        LCD_data(HOUR % 10 ) + '0');
+10_RTC.c(57): error:  #65: expected a ";"
+        LCD_data(HOUR % 10 ) + '0');
+10_RTC.c(59): error:  #41: expression must have arithmetic or pointer type
+        LCD_data(MIN / 10 ) + '0');
+10_RTC.c(59): error:  #65: expected a ";"
+        LCD_data(MIN / 10 ) + '0');
+10_RTC.c(60): error:  #41: expression must have arithmetic or pointer type
+        LCD_data(MIN % 10 ) + '0');
+10_RTC.c(60): error:  #65: expected a ";"
+        LCD_data(MIN % 10 ) + '0');
+10_RTC.c(62): error:  #41: expression must have arithmetic or pointer type
+        LCD_data(SEC / 10 ) + '0');
+10_RTC.c(62): error:  #65: expected a ";"
+        LCD_data(SEC / 10 ) + '0');
+10_RTC.c(63): error:  #41: expression must have arithmetic or pointer type
+        LCD_data(SEC % 10 ) + '0');
+10_RTC.c(63): error:  #65: expected a ";"
+        LCD_data(SEC % 10 ) + '0');
+10_RTC.c(105): error:  #167: argument of type "char *" is incompatible with parameter of type "char"
+        LCD_data("HH:MM:SS");
+10_RTC.c(117): warning:  #1-D: last line of file ends without a newline
+        
+".\10_RTC.axf" - 13 Error(s), 1 Warning(s).
+Target not created
